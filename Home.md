@@ -1,3 +1,15 @@
 Welcome to the HelpConsole wiki!
 
-Information will be provided once HelpConsole 1.0.0 available.
+## ConsoleOption
+
+### AppName
+
+### ScreenColorOption
+
+### CursorVisible
+
+### WarningSound
+
+## StartUp(ConsoleOption consoleOption = null)
+
+## FinishUp()
