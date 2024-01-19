@@ -1,4 +1,5 @@
 ### ScreenColorOption
+It holds `ForegroundColor` as `ConsoleColor` and `BackgroundColor` as `ConsoleColor`. It has a constructor `ScreenColorOption(ConsoleColor foregroundColor, ConsoleColor backgroundColor)`
 
 ### ScreenColorOption(ConsoleColor foregroundColor, ConsoleColor backgroundColor)
 
