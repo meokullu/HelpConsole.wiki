@@ -2,7 +2,7 @@
 * It uses `int`, `double`, `short`, `byte`, `sbyte` as data types to calculate percentage, with eight fractions and puts '%' at the end of string. ("14.1234567%")
 
 ### PercentageNoFrac(int item1, int item2)
-* It uses `int`, `double`, `short`, `byte`, `sbyte` as data types to calculate percentage, with no fractions and puts '%' at the end of string. ("15%")
+* It uses `int`, `double`, `short`, `byte`, `sbyte` as data types to calculate percentage, with no fractions and puts '%' at the end of string. ("15.12%")
 
 ### Percentage2F(int item1, int item2)
 * It uses `int`, `double`, `short`, `byte`, `sbyte` as data types to calculate percentage, with two fractions and puts '%' at the end of string. ("16%")
