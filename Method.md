@@ -1,7 +1,11 @@
-## SetStartMethodMelody(Melody melody)
+### SetStartMethodMelody(Melody melody)
+* Sets `Melody` while starting of method.
 
-## SetEndingMethodMelody(Melody melody)
+### SetEndingMethodMelody(Melody melody)
+* Sets `Melody` while ending of method.
 
-## StartingMethod()
+### StartingMethod()
+* Writes caller method's name into the screen with adding " started...".
 
-## EndingMethod()
+### EndingMethod()
+* Writes caller method's name into the screen with adding " started...".
