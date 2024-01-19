@@ -1,4 +1,4 @@
-## ScreenColorOption
+### ScreenColorOption
 
 ### ScreenColorOption(ConsoleColor foregroundColor, ConsoleColor backgroundColor)
 
@@ -8,6 +8,6 @@
 #### ScreenColorOptionCyan
 #### ScreenColorOptionDarkYellow
 
-## SetScreenColors(ScreenColorOption)
+### SetScreenColors(ScreenColorOption)
 
-## ShowAvailableColors()
+### ShowAvailableColors()
