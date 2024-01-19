@@ -11,8 +11,10 @@ Melody class hold `int[]` array named Notes. Combination of three elements creat
 * Default success Melody.
 
 ### Beep(Melody melody)
+* Plays provided melody.
 
 ### Sleep(int duration)
+* Set console's title as "sleeping xx ms" while sleeping then it sets console title back as previous.
 
 ### SleepWithBeeping(int duration)
-
+* During sleeping, it plays a `Melody` which has on/off sounds.
