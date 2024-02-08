@@ -3,11 +3,23 @@
 ### Write<T>(T value, ConsoleColor color)
 Writes value with specified color.
 
+### Write<T>(T value, Melody melody)
+*
+
 ### Write<T>(List<T> valueList, T expectedValue, ConsoleColor valueColor, ConsoleColor expectedColor)
 Writes values with specified valueColor and use expectedColor to write expectedValue during writing of the list.
+
+### Write<T>(List<T> valueList, T expectedValue, Melody melody, ConsoleColor valueColor, ConsoleColor expecetedColor)
+*
 
 ### WriteLine<T>(T value, ConsoleColor color)
 Writes value with specified color with new line.
 
+### WriteLine(T value, Melody melody)
+*
+
 ### WriteLine<T>(List<T> valueList, T expectedValue, ConsoleColor valueColor, ConsoleColor expectedColor)
 Writes values with specified valueColor and use expectedColor to write expectedValue during writing of the list with new line each.
+
+### WriteLine<T>(List<T> valueList, T expectedValue, Melody melody, ConsoleColor valueColor, ConsoleColor expectedColor)
+*
