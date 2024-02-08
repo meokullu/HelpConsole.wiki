@@ -9,3 +9,15 @@
 
 ### EndingMethod()
 * Writes caller method's name into the screen with adding " started...".
+
+### StartingMethod(Melody melody)
+*
+
+### StartingMethod(ConsoleColor color, Melody melody)
+*
+
+### EndingMethod(Melody melody)
+*
+
+### EndingMethod(ConsoleColor color, Melody melody)
+*
