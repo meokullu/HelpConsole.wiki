@@ -3,34 +3,34 @@ Melody class holds `int[]` array named `Notes~. Combination of three elements as
 
 #### Built-in melodies
 ```
-Beep(Warning)
+Beep(Warning);
 ```
 * Default warning Melody.
 
 ```
-Beep(Welcome)
+Beep(Welcome);
 ```
 * Default welcome Melody.
 
 ```
-Beep(Success)
+Beep(Success);
 ```
 * Default success Melody.
 
 ### Beeping
 ```
-Beep(Melody melody)
+Beep(Melody melody);
 ```
 * Plays provided melody.
 
 ### Sleeping
 ```
-Sleep(int duration)
+Sleep(int duration);
 ```
 * Set console's title as "sleeping xx ms" while sleeping then it sets console title back as previous.
 
 #### Sleeping with beeping.
 ```
-SleepWithBeeping(int duration)
+SleepWithBeeping(int duration);
 ```
 * During sleeping, it plays a `Melody` which has on/off sounds.
