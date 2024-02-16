@@ -1,5 +1,5 @@
 ### Melody
-Melody class holds `int[]` array named `Notes~. Combination of three elements as [frequency-beeping duration-waiting duration] create a simple `Melody`. First integer value indicates frequency of sound, second integer value indicated duration of sound and third integer value indicates waiting until frequency of sound played as given duration.
+Melody class holds `int[]` array named `Notes`. Combination of three elements as [frequency-beeping duration-waiting duration] create a simple `Melody`. First integer value indicates frequency of sound, second integer value indicated duration of sound and third integer value indicates waiting until frequency of sound played as given duration.
 
 #### Built-in melodies
 ```
