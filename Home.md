@@ -9,8 +9,14 @@ HelpConsole has various features to enhance your experience while you are workin
 * `WarningSound`: You can set warning beep on/off.
 * `WaitOnEnd`: You can set if you application should wait on end. `FinishUp()` method should be placed at bottom of your `Main()` method.
 
-### StartUp(ConsoleOption consoleOption = null)
-* Set default or provided `ConsoleOption` on Console.
+### Starting
+```
+StartUp(ConsoleOption consoleOption = null)
+```
+* Set default or provided `ConsoleOption` on Console Application.
 
-### FinishUp()
+### Finishing
+```
+FinishUp()
+```
 * Write "done..." message into console title and screen, beeps if `WarningSound` is on and waits for user if `WaitOnEnd` is on.
