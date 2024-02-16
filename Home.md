@@ -11,12 +11,12 @@ HelpConsole has various features to enhance your experience while you are workin
 
 ### Starting
 ```
-StartUp(ConsoleOption consoleOption = null)
+StartUp(ConsoleOption consoleOption = null);
 ```
 * Set default or provided `ConsoleOption` on Console Application.
 
 ### Finishing
 ```
-FinishUp()
+FinishUp();
 ```
 * Write "done..." message into console title and screen, beeps if `WarningSound` is on and waits for user if `WaitOnEnd` is on.
